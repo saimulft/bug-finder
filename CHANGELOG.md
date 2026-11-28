@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1
+
+- The black colour swatch in the editor now has a visible edge on dark themes.
+- The README is now a visual tour with an animated demo and screenshots, and the package homepage is the guide: https://oss.saimulislam.com/bug-finder/
+- A demo app in `examples/demo` (`npm run demo`), the one in the screenshots. It is not part of the published package.
+
 ## 0.1.0
 
 Initial release.

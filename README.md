@@ -1,9 +1,33 @@
-# bug-finder
+<h1 align="center">bug-finder</h1>
 
-Screenshot bug reports for React apps: the user drags over the problem, marks it up and says what went wrong, and your callback gets the image, the page and the device details.
+<p align="center">
+  Screenshot bug reports for React apps: the user drags over the problem, marks it up and says what went wrong, and your callback gets the image, the page and the device details.
+</p>
 
-[![npm version](https://img.shields.io/npm/v/bug-finder)](https://www.npmjs.com/package/bug-finder)
-[![license](https://img.shields.io/npm/l/bug-finder)](https://www.npmjs.com/package/bug-finder)
+<p align="center">
+  <a href="https://www.npmjs.com/package/bug-finder"><img alt="npm version" src="https://img.shields.io/npm/v/bug-finder" /></a>
+  <a href="https://www.npmjs.com/package/bug-finder"><img alt="license" src="https://img.shields.io/npm/l/bug-finder" /></a>
+</p>
+
+<p align="center">
+  <a href="https://oss.saimulislam.com/bug-finder/">Guide, examples and FAQ</a> ·
+  <a href="https://www.npmjs.com/package/bug-finder">npm</a> ·
+  <a href="https://github.com/saimulft/bug-finder">GitHub</a> ·
+  <a href="https://github.com/saimulft/bug-finder/blob/main/CHANGELOG.md">Changelog</a>
+</p>
+
+<p align="center">
+  <a href="https://oss.saimulislam.com/bug-finder/">
+  <picture>
+    <source type="image/webp" srcset="https://oss.saimulislam.com/shots/bug-finder/loop.webp" />
+    <img alt="bug-finder in a billing app: a box dragged over a total that shows $NaN, the screenshot marked up with a box, an arrow and a note, then the report sent" src="https://oss.saimulislam.com/shots/bug-finder/loop.gif" width="550" />
+  </picture>
+  </a>
+</p>
+
+<p align="center">
+  <b>The whole flow.</b> Select the problem, mark it up, describe it, send. The demo app is in examples/demo of the repository.
+</p>
 
 It powers the "Report a bug" button in the [Bundlewise CRM](https://crm.bundlewise.app) chat widget.
 
@@ -16,6 +40,41 @@ A report takes three steps, all on top of your page:
 The screenshot is drawn from the page itself with [modern-screenshot](https://github.com/qq15725/modern-screenshot), so there is no screen-sharing prompt. Password fields are always blanked out.
 
 Hosted tools such as Marker.io, BugHerd or Userback do this as a service and keep the reports on their servers. bug-finder is only the front end: the report goes to your `onSubmit`, and from there to your API, an issue tracker or an email.
+
+## See it work
+
+### Mark it up and describe it
+
+Box, arrow, pen, text and hide tools on the screenshot, with the message and email fields on the same screen. The API key was blanked out automatically by data-bugfinder-hide.
+
+<img alt="The bug-finder editor: a red box around a $NaN total, an arrow and the note NaN after coupon, the card number pixelated and the API key blanked out, with the message and email fields below" src="https://oss.saimulislam.com/shots/bug-finder/editor.webp" width="880" />
+
+<table>
+  <tr>
+    <td width="50%">
+      <img alt="The selection step: the page dimmed except a bright box dragged over the coupon and total rows, with its size shown and a bar that says Drag over the problem" src="https://oss.saimulislam.com/shots/bug-finder/select.webp" width="430" />
+      <br /><b>Drag over the problem.</b> Or take the whole screen. Esc cancels. The overlay itself never appears in the screenshot.
+    </td>
+    <td width="50%">
+      <img alt="The sent card: Thanks, we got your report, Report #128 is open, with a Follow the report link and a Done button" src="https://oss.saimulislam.com/shots/bug-finder/sent.webp" width="430" />
+      <br /><b>Tell people what happens next.</b> Return a detail and a link from onSubmit, such as the ticket number and its page.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img alt="The same bug report in a dark theme, set with the bf CSS variables" src="https://oss.saimulislam.com/shots/bug-finder/editor-dark.webp" width="430" />
+      <br /><b>Dark theme.</b> Ten CSS variables turn it dark to match the app.
+    </td>
+    <td width="50%">
+      <img alt="The editor with French labels such as Signaler un bug and Envoyer, a violet Send button and blue marks" src="https://oss.saimulislam.com/shots/bug-finder/custom.webp" width="430" />
+      <br /><b>Your colours and your language.</b> A violet accent and French labels, set with style and labels.
+    </td>
+  </tr>
+</table>
+
+The demo app in these pictures is in [`examples/demo`](examples/demo): `npm run demo` starts it.
+
+More examples and the FAQ are on the [guide](https://oss.saimulislam.com/bug-finder/).
 
 ## Install
 

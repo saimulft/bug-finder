@@ -1,6 +1,6 @@
 {
   "name": "bug-finder",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Screenshot bug reports for React apps: the user drags over the problem, marks it up and describes it, and your callback gets the image, the page and the device details.",
   "keywords": [
     "bug report",
@@ -15,7 +15,7 @@
     "screen-capture",
     "qa"
   ],
-  "homepage": "https://github.com/saimulft/bug-finder#readme",
+  "homepage": "https://oss.saimulislam.com/bug-finder/",
   "bugs": {
     "url": "https://github.com/saimulft/bug-finder/issues"
   },
@@ -42,6 +42,7 @@
   "sideEffects": false,
   "scripts": {
     "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "demo": "vite --config examples/demo/vite.config.ts",
     "lint": "eslint . && npm run lint:names",
     "lint:names": "ls-lint",
     "typecheck": "tsc --noEmit",
@@ -63,6 +64,7 @@
     "@testing-library/react": "^16.3.2",
     "@types/react": "^19.2.15",
     "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react-swc": "^4.3.3",
     "eslint": "^10.15.0",
     "eslint-plugin-react-hooks": "^7.1.1",
     "globals": "^17.14.0",
@@ -72,6 +74,7 @@
     "react-dom": "^19.2.6",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.73.0",
+    "vite": "^8.4.0",
     "vitest": "^4.1.7"
   }
 }

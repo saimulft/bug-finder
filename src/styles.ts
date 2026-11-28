@@ -91,7 +91,7 @@ ${R} .bf-tool[aria-pressed='true'] { background: ${FG}; color: ${FIELD}; }
 ${R} .bf-tool:disabled { opacity: 0.4; }
 ${R} .bf-tool-label, ${R} .bf-tool-label-wide { display: none; }
 ${R} .bf-divider { margin: 0 4px; width: 1px; height: 20px; background: ${BORDER}; }
-${R} .bf-swatch { width: 24px; height: 24px; border-radius: 9999px; border: 2px solid transparent; transition: transform 150ms cubic-bezier(0.4, 0, 0.2, 1); }
+${R} .bf-swatch { width: 24px; height: 24px; border-radius: 9999px; border: 2px solid transparent; box-shadow: inset 0 0 0 1px color-mix(in srgb, ${FG} 22%, transparent); transition: transform 150ms cubic-bezier(0.4, 0, 0.2, 1); }
 ${R} .bf-swatch[aria-pressed='true'] { border-color: ${FG}; transform: scale(1.1); }
 ${R} .bf-spacer { flex: 1 1 0%; }
 
